@@ -4,51 +4,38 @@ class Solution {
         int m = s1.length();
         int n = s2.length();
 
-        if (m > n) return false;
+        if(m > n) return false;
 
-        HashMap<Character, Integer> map = new HashMap<>();
+        int[] arr = new int[26];
 
-        // Store frequencies of s1
-        for (int i = 0; i < m; i++) {
-            char ch = s1.charAt(i);
-            map.put(ch, map.getOrDefault(ch, 0) + 1);
+        // Store frequency of s1
+        for(int i = 0; i < m; i++) {
+            arr[s1.charAt(i) - 'a']++;
         }
 
         int left = 0;
 
-        for (int right = 0; right < n; right++) {
+        for(int right = 0; right < n; right++) {
 
-            char curr = s2.charAt(right);
+            arr[s2.charAt(right) - 'a']--;
 
-            if (map.containsKey(curr)) {
-                map.put(curr, map.get(curr) - 1);
-            }
-
-            int len = right - left + 1;
-
-            if (len > m) {
-
-                char ch = s2.charAt(left);
-
-                if (map.containsKey(ch)) {
-                    map.put(ch, map.get(ch) + 1);
-                }
-
+            if(right - left + 1 > m) {
+                arr[s2.charAt(left) - 'a']++;
                 left++;
             }
 
-            if (right - left + 1 == m) {
+            if(right - left + 1 == m) {
 
                 boolean found = true;
 
-                for (int val : map.values()) {
-                    if (val != 0) {
+                for(int val : arr) {
+                    if(val != 0) {
                         found = false;
                         break;
                     }
                 }
 
-                if (found) return true;
+                if(found) return true;
             }
         }
 
