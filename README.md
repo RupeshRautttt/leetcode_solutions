@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/noname-17/leetcode_solutions/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/noname-17/leetcode_solutions/tree/master/0238-product-of-array-except-self) |
 | [0287-find-the-duplicate-number](https://github.com/noname-17/leetcode_solutions/tree/master/0287-find-the-duplicate-number) |
+| [0455-assign-cookies](https://github.com/noname-17/leetcode_solutions/tree/master/0455-assign-cookies) |
 | [0457-circular-array-loop](https://github.com/noname-17/leetcode_solutions/tree/master/0457-circular-array-loop) |
 | [0713-subarray-product-less-than-k](https://github.com/noname-17/leetcode_solutions/tree/master/0713-subarray-product-less-than-k) |
 | [0860-lemonade-change](https://github.com/noname-17/leetcode_solutions/tree/master/0860-lemonade-change) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/noname-17/leetcode_solutions/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/noname-17/leetcode_solutions/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/noname-17/leetcode_solutions/tree/master/0287-find-the-duplicate-number) |
+| [0455-assign-cookies](https://github.com/noname-17/leetcode_solutions/tree/master/0455-assign-cookies) |
 | [0457-circular-array-loop](https://github.com/noname-17/leetcode_solutions/tree/master/0457-circular-array-loop) |
 | [0567-permutation-in-string](https://github.com/noname-17/leetcode_solutions/tree/master/0567-permutation-in-string) |
 | [0876-middle-of-the-linked-list](https://github.com/noname-17/leetcode_solutions/tree/master/0876-middle-of-the-linked-list) |
@@ -99,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/noname-17/leetcode_solutions/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/noname-17/leetcode_solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/noname-17/leetcode_solutions/tree/master/0055-jump-game) |
+| [0455-assign-cookies](https://github.com/noname-17/leetcode_solutions/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/noname-17/leetcode_solutions/tree/master/0860-lemonade-change) |
 ## String
 |  |
@@ -124,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/noname-17/leetcode_solutions/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/noname-17/leetcode_solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/noname-17/leetcode_solutions/tree/master/0217-contains-duplicate) |
+| [0455-assign-cookies](https://github.com/noname-17/leetcode_solutions/tree/master/0455-assign-cookies) |
 ## Counting
 |  |
 | ------- |
@@ -187,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/noname-17/leetcode_solutions/tree/master/0075-sort-colors) |
+| [0455-assign-cookies](https://github.com/noname-17/leetcode_solutions/tree/master/0455-assign-cookies) |
 ## Bubble Sort
 |  |
 | ------- |
