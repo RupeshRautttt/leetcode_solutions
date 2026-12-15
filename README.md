@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/noname-17/leetcode_solutions/tree/master/0287-find-the-duplicate-number) |
 | [0457-circular-array-loop](https://github.com/noname-17/leetcode_solutions/tree/master/0457-circular-array-loop) |
 | [0713-subarray-product-less-than-k](https://github.com/noname-17/leetcode_solutions/tree/master/0713-subarray-product-less-than-k) |
+| [0860-lemonade-change](https://github.com/noname-17/leetcode_solutions/tree/master/0860-lemonade-change) |
 | [0904-fruit-into-baskets](https://github.com/noname-17/leetcode_solutions/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/noname-17/leetcode_solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [2965-find-missing-and-repeated-values](https://github.com/noname-17/leetcode_solutions/tree/master/2965-find-missing-and-repeated-values) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/noname-17/leetcode_solutions/tree/master/0011-container-with-most-water) |
+| [0860-lemonade-change](https://github.com/noname-17/leetcode_solutions/tree/master/0860-lemonade-change) |
 ## String
 |  |
 | ------- |
