@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/noname-17/leetcode_solutions/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/noname-17/leetcode_solutions/tree/master/0202-happy-number) |
 | [0509-fibonacci-number](https://github.com/noname-17/leetcode_solutions/tree/master/0509-fibonacci-number) |
 | [2965-find-missing-and-repeated-values](https://github.com/noname-17/leetcode_solutions/tree/master/2965-find-missing-and-repeated-values) |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/noname-17/leetcode_solutions/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/noname-17/leetcode_solutions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/noname-17/leetcode_solutions/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/noname-17/leetcode_solutions/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/noname-17/leetcode_solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/noname-17/leetcode_solutions/tree/master/0509-fibonacci-number) |
 ## Heap (Priority Queue)
@@ -236,5 +238,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/noname-17/leetcode_solutions/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/noname-17/leetcode_solutions/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
