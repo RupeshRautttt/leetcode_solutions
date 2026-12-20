@@ -13,7 +13,7 @@ class Solution {
         if(dp[i][free]!=-1)
             return dp[i][free];
         if(free==0)
-            return fn(a,n,i+1,1,dp);
+            return dp[i][free]=fn(a,n,i+1,1,dp);
         int c1=a[i]+fn(a,n,i+1,0,dp);
         int c2=fn(a,n,i+1,1,dp);
         return dp[i][free]=Math.max(c1,c2);
