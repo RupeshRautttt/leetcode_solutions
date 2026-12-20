@@ -1,13 +1,12 @@
 class Solution {
     public int fib(int n) {
-        HashMap<Integer,Integer> map=new HashMap<>();
-
-        if(n==0 || n==1) return n;
-        if(map.containsKey(n)) return map.get(n);
-        int a1=fib(n-1);
-        int a2=fib(n-2);
-        int ans=a1+a2;
-        map.put(n,ans);
-        return ans;
+     if(n<=1)return n;
+     int f1=0,f2=1;
+     for(int i=2;i<=n;i++){
+        int f3=f1+f2;
+        f1=f2;
+        f2=f3;
+     } 
+     return f2;  
     }
 }
